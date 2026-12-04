@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms nanopay_reentrancy_blocked
+#print axioms nanopay_underpaid_rejected
+#print axioms nanopay_zero_owner_rejected
+#print axioms nanopay_mint_preserves_cap
+#print axioms nanopay_mint_conserves_supply_diff
+end LeanVerify
